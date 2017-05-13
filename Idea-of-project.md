@@ -1,0 +1,2 @@
+Many young people organize fun tournaments for different games on parties, also many bars and clubs organize local tournaments for visitors. Usually this tournaments are managed by pen and paper with one or several peoples. 
+This project allows to manage tournament with one local DB, that stores all information about it.
